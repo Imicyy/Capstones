@@ -1,0 +1,288 @@
+[{
+  "_id": {
+    "$oid": "682bed8d0a39214f1fa2f63e"
+  },
+  "first_name": "Charles Ivan",
+  "middle_name": "C",
+  "last_name": "Monserate",
+  "barangay": "Barangay 4",
+  "purok": "Gomez Extension",
+  "contact": "09675423131",
+  "birthday": {
+    "$date": "2003-12-10T00:00:00.000Z"
+  },
+  "age": 21,
+  "gender": "Male",
+  "place_of_birth": "Silay City",
+  "education_level": "Elementary Level",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Unemployed",
+  "employment_category": null,
+  "employment_type": null,
+  "Assembly": "Yes",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [
+    "Out of School Youth"
+  ],
+  "youth_classification_other": null,
+  "youth_age_group": [
+    "Core Youth (18−24 yrs old)"
+  ],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-05-20T02:48:45.467Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-20T02:48:45.481Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682bf8e40a39214f1fa2f770"
+  },
+  "first_name": "Jenny Bebz",
+  "middle_name": "T",
+  "last_name": "Monserate",
+  "barangay": "Barangay Rizal",
+  "purok": "Matagoy",
+  "contact": "09675423131",
+  "birthday": {
+    "$date": "2000-08-10T00:00:00.000Z"
+  },
+  "age": 24,
+  "gender": "Male",
+  "place_of_birth": "Silay City",
+  "education_level": "High School Graduate",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Employee",
+  "employment_category": "Government",
+  "employment_type": "Permanent/Regular",
+  "Assembly": "Yes",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [
+    "Out of School Youth"
+  ],
+  "youth_classification_other": null,
+  "youth_age_group": [
+    "Core Youth (18−24 yrs old)"
+  ],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-05-20T03:37:08.980Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-20T03:37:08.982Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682bfdf20a39214f1fa2f7a7"
+  },
+  "first_name": "Mary",
+  "middle_name": "June",
+  "last_name": "Gallano",
+  "barangay": "Barangay Lantad",
+  "purok": "Mapisanon",
+  "contact": "09675423131",
+  "birthday": {
+    "$date": "2002-10-21T00:00:00.000Z"
+  },
+  "age": 22,
+  "gender": "Female",
+  "place_of_birth": "Silay City",
+  "education_level": "Elementary Graduate",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Employee",
+  "employment_category": "Government",
+  "employment_type": "Seasonal",
+  "Assembly": "Yes",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [
+    "Out of School Youth"
+  ],
+  "youth_classification_other": null,
+  "youth_age_group": [
+    "Core Youth (18−24 yrs old)"
+  ],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-05-20T03:58:42.460Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-20T03:58:42.461Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682bffac0a39214f1fa2f7ad"
+  },
+  "first_name": "Charles",
+  "middle_name": "Andre",
+  "last_name": "Alde",
+  "barangay": "Barangay Guinhalaran",
+  "purok": "Baybayon",
+  "contact": "09464519088",
+  "birthday": {
+    "$date": "2003-06-25T00:00:00.000Z"
+  },
+  "age": 21,
+  "gender": "Male",
+  "place_of_birth": "Silay City",
+  "education_level": "College Graduate",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Self-employed",
+  "employment_category": null,
+  "employment_type": null,
+  "Assembly": "No",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [
+    "In School Youth"
+  ],
+  "youth_classification_other": null,
+  "youth_age_group": [
+    "Core Youth (18−24 yrs old)"
+  ],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-05-20T04:06:04.107Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-20T04:06:04.108Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "682c16a9c16c2d555f764e47"
+  },
+  "first_name": "John Paul",
+  "middle_name": "Pakak",
+  "last_name": "Ignacio",
+  "barangay": "Barangay Hawaiian",
+  "purok": "Colisap",
+  "contact": "09675423131",
+  "birthday": {
+    "$date": "2003-03-24T00:00:00.000Z"
+  },
+  "age": 22,
+  "gender": "Male",
+  "place_of_birth": "Silay City",
+  "education_level": "Elementary Level",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Unemployed",
+  "employment_category": null,
+  "employment_type": null,
+  "Assembly": "Yes",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [
+    "Out of School Youth"
+  ],
+  "youth_classification_other": null,
+  "youth_age_group": [],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-05-20T05:44:09.727Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-20T05:44:09.729Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f7d911e2f259741cac3eee"
+  },
+  "first_name": "CHARLES IVAN",
+  "middle_name": "COLADO",
+  "last_name": "MONSERATE",
+  "barangay": "Barangay 4",
+  "purok": "Gomez Extension",
+  "contact": "09464519088",
+  "birthday": {
+    "$date": "2003-10-14T00:00:00.000Z"
+  },
+  "age": 22,
+  "gender": "Male",
+  "place_of_birth": "SILAY CITY",
+  "education_level": "College Level",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Unemployed",
+  "employment_category": null,
+  "employment_type": null,
+  "Assembly": "No",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [],
+  "youth_classification_other": null,
+  "youth_age_group": [],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-10-21T19:03:45.803Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-21T19:03:45.806Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f7da25e2f259741cac3ef1"
+  },
+  "first_name": "CHARLES IVAN",
+  "middle_name": "COLADO",
+  "last_name": "MONSERATE",
+  "barangay": "Barangay Rizal",
+  "purok": "Paradise",
+  "contact": "09464519088",
+  "birthday": {
+    "$date": "2003-10-14T00:00:00.000Z"
+  },
+  "age": 22,
+  "gender": "Male",
+  "place_of_birth": "SILAY CITY",
+  "education_level": "High School Graduate",
+  "registered_sk": "Yes",
+  "voted_sk": "Yes",
+  "registered_national": "Yes",
+  "employment_status": "Employee",
+  "employment_category": "Government",
+  "employment_type": "Permanent/Regular",
+  "Assembly": "Yes",
+  "sk_times": null,
+  "reason": null,
+  "youth_classification": [
+    "Out of School Youth"
+  ],
+  "youth_classification_other": null,
+  "youth_age_group": [
+    "Core Youth (18−24 yrs old)"
+  ],
+  "youth_age_group_other": null,
+  "createdAt": {
+    "$date": "2025-10-21T19:08:21.903Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-21T19:08:21.903Z"
+  },
+  "__v": 0
+}]
